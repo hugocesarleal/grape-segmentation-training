@@ -175,4 +175,4 @@ evaluation, is distributed under its own license (AGPL-3.0).
 - [Grape Frame Extractor](https://doi.org/10.5281/zenodo.20874000): extraction of frames from the vineyard videos.
 - [Grape Dataset Deduplication](https://doi.org/10.5281/zenodo.20874787): removal of redundant images by perceptual hashing.
 - [Viticulture Bibliometrics](https://doi.org/10.5281/zenodo.23849698): bibliometric analysis of the literature on computer vision in viticulture.
-- [Seed Variance and Power Analysis](https://github.com/hugocesarleal/seed-variance-power-analysis): chi-square test and power analysis of the seed variability runs trained here.
+- [Seed Variance and Power Analysis](https://doi.org/10.5281/zenodo.24945862): chi-square test and power analysis of the seed variability runs trained here.
